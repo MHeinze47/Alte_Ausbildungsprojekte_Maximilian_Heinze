@@ -1,0 +1,19 @@
+﻿<Application x:Class="wpfRechner.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:wpfRechner"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary x:Name="SchaltflaechenStyle">
+            <Style TargetType="Button" x:Name="ButtonStyle">
+                <Setter Property="FontSize" Value="30"/>
+                <Setter Property="FontWeight" Value="DemiBold"/>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Foreground" Value="Red"/>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

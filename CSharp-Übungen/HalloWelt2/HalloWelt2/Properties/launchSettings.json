@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "HalloWelt2": {
+      "commandName": "Project",
+      "commandLineArgs": "Lieber"
+    }
+  }
+}

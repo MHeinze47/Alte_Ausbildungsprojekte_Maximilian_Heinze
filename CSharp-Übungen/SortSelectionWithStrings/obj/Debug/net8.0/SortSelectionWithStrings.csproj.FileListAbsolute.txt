@@ -1,0 +1,29 @@
+C:\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.exe
+C:\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.deps.json
+C:\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.runtimeconfig.json
+C:\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.dll
+C:\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.pdb
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.AssemblyInfoInputs.cache
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.AssemblyInfo.cs
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.csproj.CoreCompileInputs.cache
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.dll
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\refint\SortSelectionWithStrings.dll
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.pdb
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.genruntimeconfig.cache
+C:\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\ref\SortSelectionWithStrings.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\bin\Debug\net8.0\SortSelectionWithStrings.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\refint\SortSelectionWithStrings.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\SortSelectionWithStrings.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SortSelectionWithStrings\obj\Debug\net8.0\ref\SortSelectionWithStrings.dll

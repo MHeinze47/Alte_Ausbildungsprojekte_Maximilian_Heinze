@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "aqllB/owrWQ=",
+  "success": true,
+  "projectFilePath": "D:\\Programmierung und Gestaltung\\GitHub\\Alte_Ausbildungsprojekte_Maximilian_Heinze\\CSharp-Übungen\\DatenbankVerbindungKiste\\DatenbankVerbindungKiste.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.applicationinsights\\2.23.0\\microsoft.applicationinsights.2.23.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.data.sqlite\\9.0.8\\microsoft.data.sqlite.9.0.8.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.data.sqlite.core\\9.0.8\\microsoft.data.sqlite.core.9.0.8.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testing.extensions.telemetry\\1.7.3\\microsoft.testing.extensions.telemetry.1.7.3.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testing.extensions.trxreport.abstractions\\1.7.3\\microsoft.testing.extensions.trxreport.abstractions.1.7.3.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testing.extensions.vstestbridge\\1.7.3\\microsoft.testing.extensions.vstestbridge.1.7.3.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testing.platform\\1.7.3\\microsoft.testing.platform.1.7.3.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testing.platform.msbuild\\1.7.3\\microsoft.testing.platform.msbuild.1.7.3.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testplatform.adapterutilities\\17.13.0\\microsoft.testplatform.adapterutilities.17.13.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.13.0\\microsoft.testplatform.objectmodel.17.13.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\nunit\\4.4.0\\nunit.4.4.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\nunit3testadapter\\5.1.0\\nunit3testadapter.5.1.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.10\\sqlitepclraw.bundle_e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\sqlitepclraw.core\\2.1.10\\sqlitepclraw.core.2.1.10.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.10\\sqlitepclraw.lib.e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.10\\sqlitepclraw.provider.e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\system.diagnostics.diagnosticsource\\5.0.0\\system.diagnostics.diagnosticsource.5.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\system.reflection.metadata\\1.6.0\\system.reflection.metadata.1.6.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

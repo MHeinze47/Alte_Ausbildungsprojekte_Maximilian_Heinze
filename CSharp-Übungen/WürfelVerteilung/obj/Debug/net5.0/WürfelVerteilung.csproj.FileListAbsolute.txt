@@ -1,0 +1,16 @@
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\WürfelVerteilung.exe
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\WürfelVerteilung.deps.json
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\WürfelVerteilung.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\WürfelVerteilung.runtimeconfig.dev.json
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\WürfelVerteilung.dll
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\ref\WürfelVerteilung.dll
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\bin\Debug\net5.0\WürfelVerteilung.pdb
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.GeneratedMSBuildEditorConfig.editorconfig
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.AssemblyInfoInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.AssemblyInfo.cs
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.csproj.CoreCompileInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.dll
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\ref\WürfelVerteilung.dll
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.pdb
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.genruntimeconfig.cache
+G:\Maximilian\C#\CSharp-Übungen\WürfelVerteilung\obj\Debug\net5.0\WürfelVerteilung.csproj.AssemblyReference.cache

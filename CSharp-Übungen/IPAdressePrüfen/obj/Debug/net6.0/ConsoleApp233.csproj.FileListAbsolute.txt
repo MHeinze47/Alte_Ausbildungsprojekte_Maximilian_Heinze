@@ -1,0 +1,15 @@
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.csproj.AssemblyReference.cache
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.GeneratedMSBuildEditorConfig.editorconfig
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.AssemblyInfoInputs.cache
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.AssemblyInfo.cs
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.csproj.CoreCompileInputs.cache
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\bin\Debug\net6.0\ConsoleApp233.exe
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\bin\Debug\net6.0\ConsoleApp233.deps.json
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\bin\Debug\net6.0\ConsoleApp233.runtimeconfig.json
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\bin\Debug\net6.0\ConsoleApp233.dll
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\bin\Debug\net6.0\ConsoleApp233.pdb
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.dll
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\refint\ConsoleApp233.dll
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.pdb
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ConsoleApp233.genruntimeconfig.cache
+G:\Mücahit\C#\ConsoleApp233\ConsoleApp233\obj\Debug\net6.0\ref\ConsoleApp233.dll

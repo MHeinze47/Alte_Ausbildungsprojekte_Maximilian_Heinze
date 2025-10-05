@@ -1,0 +1,413 @@
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.exe
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.deps.json
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.runtimeconfig.json
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.pdb
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Azure.Core.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Azure.Identity.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Humanizer.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.CodeDom.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Memory.Data.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.csproj.AssemblyReference.cache
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.GeneratedMSBuildEditorConfig.editorconfig
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.AssemblyInfoInputs.cache
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.AssemblyInfo.cs
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.csproj.CoreCompileInputs.cache
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLa.817A6815.Up2Date
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\refint\EFCoreLagerverwaltung.dll
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.pdb
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.genruntimeconfig.cache
+D:\EFCore-Uebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\ref\EFCoreLagerverwaltung.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.exe
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.deps.json
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.runtimeconfig.json
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.pdb
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Azure.Core.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Azure.Identity.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Humanizer.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.CodeDom.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Memory.Data.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.csproj.AssemblyReference.cache
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.GeneratedMSBuildEditorConfig.editorconfig
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.AssemblyInfoInputs.cache
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.AssemblyInfo.cs
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.csproj.CoreCompileInputs.cache
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLa.817A6815.Up2Date
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\refint\EFCoreLagerverwaltung.dll
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.pdb
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.genruntimeconfig.cache
+D:\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\ref\EFCoreLagerverwaltung.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\EFCoreLagerverwaltung.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Azure.Core.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Azure.Identity.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Humanizer.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.ClientModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.CodeDom.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Text.Json.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.csproj.AssemblyReference.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLa.817A6815.Up2Date
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\refint\EFCoreLagerverwaltung.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\EFCoreLagerverwaltung.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\EFCore-CSharpUebungen\EFCoreLagerverwaltung\obj\Debug\net8.0\ref\EFCoreLagerverwaltung.dll

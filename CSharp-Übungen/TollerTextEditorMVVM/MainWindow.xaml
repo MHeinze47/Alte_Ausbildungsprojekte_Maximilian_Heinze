@@ -1,0 +1,106 @@
+﻿<Window x:Class="TollerTextEditorMVVM.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+        xmlns:local="clr-namespace:TollerTextEditorMVVM" 
+        xmlns:converter="clr-namespace:TollerTextEditorMVVM.Converter"
+        d:DataContext="{d:DesignInstance local:TollerTextEditorMVVMViewModel}"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="520" Width="960">
+    <Window.Resources>
+        <converter:BooleanToFontWeightConverter x:Key="FettConverter"/>
+        <converter:BooleanToFontStyleConverter x:Key="KusivConverter"/>
+        <converter:ColorPickerToBrushConverter x:Key="ColorPickerConverter"/>
+        <converter:DateTimeToStringConverter x:Key="DateTimeConverter"/>
+    </Window.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Height="80" Width="940" Grid.ColumnSpan="2">
+            <GroupBox Header="Schriftstil" Margin="5" Height="70">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <ToggleButton Content="Fett" Height="20" Width="50" Margin="5" x:Name="btnFett" FontWeight="Bold" IsChecked="{Binding IstFett}"/>
+                    <ToggleButton Content="Kusiv" Height="20" Width="50" Margin="5" x:Name="btnKusiv" FontStyle="Italic" IsChecked="{Binding IstKusiv}"/>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="Textfarbe" Margin="5" Height="70">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <RadioButton Grid.Row="0" Content="Rot" VerticalAlignment="Center" Margin="5" x:Name="rbtnRot" IsChecked="{Binding IstRot}"/>
+                    <RadioButton Grid.Row="0" Content="Grün" VerticalAlignment="Center" Margin="5" x:Name="rbtnGruen" IsChecked="{Binding IstGruen}"/>
+                    <RadioButton Grid.Row="0" Content="Schwarz" VerticalAlignment="Center" Margin="5" x:Name="rbtnSchwarz" IsChecked="{Binding IstSchwarz}"/>
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="Textgroesse" Margin="5" Height="70">
+                <DockPanel VerticalAlignment="Center" Height="30" Margin="5">
+                    <Slider Minimum="1" Maximum="100" Width="150" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True" 
+                        x:Name="slTextgroesse" Value="{Binding Textgroesse}"/>
+                    <TextBox DockPanel.Dock="Right" TextAlignment="Right" Width="40" Height="20" Text="{Binding Textgroesse}"/>
+                </DockPanel>
+            </GroupBox >
+            <GroupBox Header="Schriftart" Margin="5" Height="70">
+                <ComboBox Width="Auto" VerticalAlignment="Center" Margin="5" x:Name="cbSchriftart" Height="30" 
+                      ItemsSource="{Binding FontFamilies}" SelectedItem="{Binding BestimmteFont}">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border BorderBrush="DarkGreen" BorderThickness="0,0,0,2">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="{Binding}" Margin="3" Width="150"/>
+                                    <Separator BorderThickness="10" BorderBrush="Gray">
+                                        <Separator.LayoutTransform>
+                                            <RotateTransform Angle="90"/>
+                                        </Separator.LayoutTransform>
+                                    </Separator>
+                                    <TextBlock Text="Fett" Margin="3" FontFamily="{Binding}" FontWeight="Bold"/>
+                                    <Separator BorderThickness="10" BorderBrush="Gray">
+                                        <Separator.LayoutTransform>
+                                            <RotateTransform Angle="90"/>
+                                        </Separator.LayoutTransform>
+                                    </Separator>
+                                    <TextBlock Text="Kusiv" Margin="3" FontFamily="{Binding}" FontStyle="Italic" />
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+            </GroupBox>
+            <GroupBox Header="Hintergrundfarbe" Margin="5" Height="70">
+                <xctk:ColorPicker Width="40" VerticalAlignment="Center" Margin="5" BorderBrush="Black" DisplayColorAndName="True" 
+                              x:Name="cpHintergrundfarbe" SelectedColor="{Binding Hintergrundfarbe}"/>
+            </GroupBox>
+        </StackPanel>
+        <TextBox Grid.Row="1" BorderBrush="Black" TextWrapping="Wrap" AcceptsReturn="True" 
+                 VerticalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Auto"
+                 FontSize="{Binding Textgroesse}"
+                 FontFamily="{Binding BestimmteFont}"
+                 Background="{Binding Hintergrundfarbe, Converter={StaticResource ColorPickerConverter}}"
+                 FontWeight="{Binding IstFett, Converter={StaticResource FettConverter}}"
+                 FontStyle="{Binding IstKusiv, Converter={StaticResource KusivConverter}}"
+                 Foreground="{Binding Textfarbe}"
+                 Text="{Binding Textinhalt, NotifyOnTargetUpdated=True, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}">
+        </TextBox>
+        <StackPanel Orientation="Vertical" Grid.Column="1" Grid.Row="1">
+            <Label Content="Verbotene Worte:" FontWeight="Bold"/>
+            <Separator Margin="3"/>
+            <ListBox ItemsSource="{Binding VerboteneWorte}" Height="Auto" BorderBrush="White"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+            <Label Content="Datum der Notiz" FontWeight="Bold" Margin="5"/>
+            <DatePicker Margin="5" SelectedDate="{Binding Datum}" />
+            <Label Content="{Binding Datum, Converter={StaticResource DateTimeConverter}}" Margin="5"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Grid.ColumnSpan="2">
+            <Label Content="Name der Notiz" FontWeight="Bold" Margin="5"/>
+            <TextBox Width="150" Margin="10" Text="{Binding Notiznamen}"/>
+            <Button Width="150" Margin="5" Content="Speichern" Command="{Binding AbspeichernCommand}" IsEnabled="{Binding IstKlickbar}"/>
+        </StackPanel>
+    </Grid>
+</Window>

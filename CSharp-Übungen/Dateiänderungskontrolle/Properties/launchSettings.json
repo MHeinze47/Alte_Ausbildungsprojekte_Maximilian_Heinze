@@ -1,0 +1,8 @@
+﻿{
+  "profiles": {
+    "Dateiänderungskontrolle": {
+      "commandName": "Project",
+      "commandLineArgs": "-r M:\\clics.Logs\\Dateiänderungskontrolle \"Hallo Blue\""
+    }
+  }
+}

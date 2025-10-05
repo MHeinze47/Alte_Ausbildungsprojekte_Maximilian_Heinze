@@ -1,0 +1,157 @@
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\NUnit3.TestAdapter.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\NUnit3.TestAdapter.pdb
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\nunit.engine.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\nunit.engine.api.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\nunit.engine.core.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\testcentric.engine.metadata.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.exe
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.deps.json
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.runtimeconfig.dev.json
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.pdb
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\clics.Tools.Core.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.csproj.AssemblyReference.cache
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.Form1.resources
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.Properties.Resources.resources
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.csproj.GenerateResource.cache
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.GeneratedMSBuildEditorConfig.editorconfig
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.AssemblyInfoInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.AssemblyInfo.cs
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.csproj.CoreCompileInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktf.6BCA1873.Up2Date
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\refint\Kontaktformular.dll
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.pdb
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.genruntimeconfig.cache
+G:\Maximilian\C#\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\ref\Kontaktformular.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\NUnit3.TestAdapter.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\nunit.engine.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\nunit.engine.api.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\nunit.engine.core.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\testcentric.engine.metadata.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\NUnit3.TestAdapter.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.runtimeconfig.dev.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Kontaktformular.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.ApplicationInsights.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.Telemetry.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.VSTestBridge.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.Testing.Platform.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.MSBuild.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.TestPlatform.AdapterUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\bin\Debug\net5.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.csproj.AssemblyReference.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.Form1.resources
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.Properties.Resources.resources
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.csproj.GenerateResource.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.gentestingplatformentrypointinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.genautoregisteredextensionsinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktf.6BCA1873.Up2Date
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\refint\Kontaktformular.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\Kontaktformular.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kontaktformular\obj\Debug\net5.0-windows\ref\Kontaktformular.dll

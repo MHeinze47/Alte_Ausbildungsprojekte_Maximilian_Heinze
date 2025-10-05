@@ -1,0 +1,151 @@
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\NUnit3.TestAdapter.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\NUnit3.TestAdapter.pdb
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\nunit.engine.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\nunit.engine.api.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\nunit.engine.core.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\testcentric.engine.metadata.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.exe
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.deps.json
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.runtimeconfig.dev.json
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.pdb
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\clics.Tools.Core.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.csproj.AssemblyReference.cache
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.GeneratedMSBuildEditorConfig.editorconfig
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.AssemblyInfoInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.AssemblyInfo.cs
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.csproj.CoreCompileInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\Schaltja.86C90B98.Up2Date
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\refint\SchaltjahreSchleife.dll
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.pdb
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.genruntimeconfig.cache
+G:\Maximilian\C#\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\ref\SchaltjahreSchleife.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\NUnit3.TestAdapter.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\nunit.engine.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\nunit.engine.api.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\nunit.engine.core.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\testcentric.engine.metadata.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\NUnit3.TestAdapter.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.runtimeconfig.dev.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\SchaltjahreSchleife.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.ApplicationInsights.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.Testing.Extensions.Telemetry.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.Testing.Platform.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.Testing.Extensions.MSBuild.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.TestPlatform.AdapterUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\bin\Debug\net5.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.csproj.AssemblyReference.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.gentestingplatformentrypointinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.genautoregisteredextensionsinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\Schaltja.86C90B98.Up2Date
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\refint\SchaltjahreSchleife.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\SchaltjahreSchleife.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SchaltjahreSchleife\obj\Debug\net5.0\ref\SchaltjahreSchleife.dll

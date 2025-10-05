@@ -1,0 +1,197 @@
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\NUnit3.TestAdapter.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\NUnit3.TestAdapter.pdb
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\nunit.engine.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\nunit.engine.api.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\nunit.engine.core.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\testcentric.engine.metadata.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.exe
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.deps.json
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.runtimeconfig.dev.json
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.pdb
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\clics.Tools.Core.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.NET5.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.NET5.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.NET5.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.NET5.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.Toolkit.NET5.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\hu\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja-JP\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ro\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\sv\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.NET5.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.csproj.AssemblyReference.cache
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\MainWindow.g.cs
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\App.g.cs
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor_MarkupCompile.cache
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor_MarkupCompile.lref
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\MainWindow.baml
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.g.resources
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.GeneratedMSBuildEditorConfig.editorconfig
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.AssemblyInfoInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.AssemblyInfo.cs
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.csproj.CoreCompileInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerT.C4ECBC1A.Up2Date
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\refint\SimplerTextEditor.dll
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.pdb
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.genruntimeconfig.cache
+G:\Maximilian\C#\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\ref\SimplerTextEditor.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\NUnit3.TestAdapter.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\nunit.engine.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\nunit.engine.api.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\nunit.engine.core.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\testcentric.engine.metadata.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\NUnit3.TestAdapter.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.runtimeconfig.dev.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\SimplerTextEditor.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.AvalonDock.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Xceed.Wpf.Toolkit.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.ApplicationInsights.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.Telemetry.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.VSTestBridge.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.Testing.Platform.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.Testing.Extensions.MSBuild.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.TestPlatform.AdapterUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\bin\Debug\net5.0-windows\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.csproj.AssemblyReference.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\MainWindow.g.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\App.g.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor_MarkupCompile.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor_MarkupCompile.lref
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\MainWindow.baml
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.g.resources
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.gentestingplatformentrypointinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.genautoregisteredextensionsinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerT.C4ECBC1A.Up2Date
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\refint\SimplerTextEditor.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\SimplerTextEditor.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\SimplerTextEditor\obj\Debug\net5.0-windows\ref\SimplerTextEditor.dll

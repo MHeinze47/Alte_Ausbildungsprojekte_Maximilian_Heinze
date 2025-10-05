@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Konfiguration>
+	<Standardparameter>
+		<BeispielElement1>Wert 1</BeispielElement1>
+		<BeispielElement2>Wert 2</BeispielElement2>
+		<AusnahmeMailEmpfaenger>maximilian.heinze@clics.de</AusnahmeMailEmpfaenger>
+	</Standardparameter>
+	<Zusatzparameter>
+		<ZusatzElement1>Wert 1</ZusatzElement1>
+		<ZusatzElement2>Wert 2</ZusatzElement2>
+	</Zusatzparameter>
+</Konfiguration>

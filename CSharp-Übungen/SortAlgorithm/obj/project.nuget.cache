@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "ia2bCqMSFHMkFdbIxd0sGKlkWf2XovdwUvr09+zQklvu15oLI3SMpQkRrpR3nYZOgw+kyVJ+tph7s/01wExGlg==",
+  "success": true,
+  "projectFilePath": "C:\\CSharp-Übungen\\SortAlgorithm\\SortAlgorithm.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1803",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "You are running the 'restore' operation with an 'HTTP' source, 'http://clicscicd:8081/repository/nuget-group/'. Non-HTTPS access will be removed in a future version. Consider migrating to an 'HTTPS' source."
+    }
+  ]
+}

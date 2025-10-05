@@ -1,0 +1,285 @@
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\testhost.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.deps.json
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\testhost.exe
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.engine.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.engine.api.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.engine.core.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\testcentric.engine.metadata.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.exe
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.deps.json
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.pdb
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Newtonsoft.Json.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.framework.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.framework.legacy.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.pdb
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.csproj.AssemblyReference.cache
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.GeneratedMSBuildEditorConfig.editorconfig
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.AssemblyInfoInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.AssemblyInfo.cs
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.csproj.CoreCompileInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSor.6372AEA1.Up2Date
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\refint\QuickSortWIthRecursion.dll
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.pdb
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.genruntimeconfig.cache
+G:\Maximilian\C#\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\ref\QuickSortWIthRecursion.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\testhost.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\testhost.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.engine.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.engine.api.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.engine.core.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\testcentric.engine.metadata.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\QuickSortWIthRecursion.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.ApplicationInsights.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.Testing.Extensions.Telemetry.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.Testing.Platform.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.Testing.Extensions.MSBuild.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.AdapterUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.framework.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\nunit.framework.legacy.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\bin\Debug\net8.0\rabatt_test.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.csproj.AssemblyReference.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.gentestingplatformentrypointinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\MicrosoftTestingPlatformEntryPoint.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.genautoregisteredextensionsinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\SelfRegisteredExtensions.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSor.6372AEA1.Up2Date
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\refint\QuickSortWIthRecursion.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\QuickSortWIthRecursion.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\QuickSortWIthRecursion\obj\Debug\net8.0\ref\QuickSortWIthRecursion.dll

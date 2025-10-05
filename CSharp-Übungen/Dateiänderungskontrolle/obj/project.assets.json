@@ -1,0 +1,301 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "clics.Batch.Core/3.1.0.23": {
+        "type": "package",
+        "dependencies": {
+          "CsvHelper": "27.2.1",
+          "Newtonsoft.Json": "13.0.1",
+          "clics.Logger": "1.0.0.24",
+          "clics.Tools.Core": "1.0.1.20"
+        },
+        "compile": {
+          "lib/net8.0/clics.Batch.Core.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/clics.Batch.Core.dll": {}
+        }
+      },
+      "clics.Logger/1.0.0.24": {
+        "type": "package",
+        "dependencies": {
+          "NLog": "4.7.13",
+          "Newtonsoft.Json": "13.0.1"
+        },
+        "compile": {
+          "lib/net5.0/clics.Logger.dll": {}
+        },
+        "runtime": {
+          "lib/net5.0/clics.Logger.dll": {}
+        },
+        "build": {
+          "build/clics.Logger.targets": {}
+        }
+      },
+      "clics.Tools.Core/1.3.0.31": {
+        "type": "package",
+        "compile": {
+          "lib/net5.0/clics.Tools.Core.dll": {}
+        },
+        "runtime": {
+          "lib/net5.0/clics.Tools.Core.dll": {}
+        }
+      },
+      "CsvHelper/27.2.1": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/CsvHelper.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/CsvHelper.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "NLog/4.7.13": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/NLog.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/NLog.dll": {
+            "related": ".xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "clics.Batch.Core/3.1.0.23": {
+      "sha512": "+YY17SdlCLJzdBoxC7g5XL+Q1U7p09cI9C/tDcShmXFnn5yyZXEqEZV74G81ZOSHOp3rV27T5POvEtI0ZGW8cA==",
+      "type": "package",
+      "path": "clics.batch.core/3.1.0.23",
+      "files": [
+        ".nupkg.metadata",
+        "clics.batch.core.3.1.0.23.nupkg.sha512",
+        "clics.batch.core.nuspec",
+        "clicsIcon.png",
+        "content/clicsIcon.ico",
+        "lib/net8.0/clics.Batch.Core.dll"
+      ]
+    },
+    "clics.Logger/1.0.0.24": {
+      "sha512": "ez8HkXw9l0txYvknTNsKznbk7j14HfYRinl9JuY1ImLCyYvWbT4tPa85lfO0UclAHa1E+ZLZWrc6sCMMTk+p3g==",
+      "type": "package",
+      "path": "clics.logger/1.0.0.24",
+      "files": [
+        ".nupkg.metadata",
+        "build/clics.Logger.config",
+        "build/clics.Logger.json",
+        "build/clics.Logger.targets",
+        "clics.logger.1.0.0.24.nupkg.sha512",
+        "clics.logger.nuspec",
+        "clicsIcon.png",
+        "lib/net5.0/clics.Logger.dll"
+      ]
+    },
+    "clics.Tools.Core/1.3.0.31": {
+      "sha512": "mFzqilAF8jviFmjU/SlIYlLR47E0U4HtYiDAZeOFBpszANpZ8scXPDDdVKCaoauz1mx6mbu8C1LW7Z3XS5TBdw==",
+      "type": "package",
+      "path": "clics.tools.core/1.3.0.31",
+      "files": [
+        ".nupkg.metadata",
+        "clics.tools.core.1.3.0.31.nupkg.sha512",
+        "clics.tools.core.nuspec",
+        "clicsIcon.png",
+        "content/clicsIcon.ico",
+        "lib/net5.0/clics.Tools.Core.dll"
+      ]
+    },
+    "CsvHelper/27.2.1": {
+      "sha512": "uS5ix5hL9gL5taiAG//CScyJa8Fn1ZOh3FDhDvf4laboESFs84mCNropfp7PIt8xCkyQofljFpqu1B5UnSXjyA==",
+      "type": "package",
+      "path": "csvhelper/27.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "csvhelper.27.2.1.nupkg.sha512",
+        "csvhelper.nuspec",
+        "lib/net45/CsvHelper.dll",
+        "lib/net45/CsvHelper.xml",
+        "lib/net47/CsvHelper.dll",
+        "lib/net47/CsvHelper.xml",
+        "lib/net5.0/CsvHelper.dll",
+        "lib/net5.0/CsvHelper.xml",
+        "lib/net6.0/CsvHelper.dll",
+        "lib/net6.0/CsvHelper.xml",
+        "lib/netstandard2.0/CsvHelper.dll",
+        "lib/netstandard2.0/CsvHelper.xml",
+        "lib/netstandard2.1/CsvHelper.dll",
+        "lib/netstandard2.1/CsvHelper.xml"
+      ]
+    },
+    "Newtonsoft.Json/13.0.1": {
+      "sha512": "ppPFpBcvxdsfUonNcvITKqLl3bqxWbDCZIzDWHzjpdAHRFfZe0Dw9HmA0+za13IdyrgJwpkDTDA9fHaxOrt20A==",
+      "type": "package",
+      "path": "newtonsoft.json/13.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "lib/net20/Newtonsoft.Json.dll",
+        "lib/net20/Newtonsoft.Json.xml",
+        "lib/net35/Newtonsoft.Json.dll",
+        "lib/net35/Newtonsoft.Json.xml",
+        "lib/net40/Newtonsoft.Json.dll",
+        "lib/net40/Newtonsoft.Json.xml",
+        "lib/net45/Newtonsoft.Json.dll",
+        "lib/net45/Newtonsoft.Json.xml",
+        "lib/netstandard1.0/Newtonsoft.Json.dll",
+        "lib/netstandard1.0/Newtonsoft.Json.xml",
+        "lib/netstandard1.3/Newtonsoft.Json.dll",
+        "lib/netstandard1.3/Newtonsoft.Json.xml",
+        "lib/netstandard2.0/Newtonsoft.Json.dll",
+        "lib/netstandard2.0/Newtonsoft.Json.xml",
+        "newtonsoft.json.13.0.1.nupkg.sha512",
+        "newtonsoft.json.nuspec",
+        "packageIcon.png"
+      ]
+    },
+    "NLog/4.7.13": {
+      "sha512": "AvoGpCuq36B+0wY313XA6gC+YeMvk24rqF8P+HS9fInBGOjCzPjpXp2ln9ATZjPOJtXgHfc8zNmTjyswFGLxvg==",
+      "type": "package",
+      "path": "nlog/4.7.13",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/monoandroid44/NLog.dll",
+        "lib/monoandroid44/NLog.xml",
+        "lib/net35/NLog.dll",
+        "lib/net35/NLog.xml",
+        "lib/net40-client/NLog.dll",
+        "lib/net40-client/NLog.xml",
+        "lib/net45/NLog.dll",
+        "lib/net45/NLog.xml",
+        "lib/netstandard1.3/NLog.dll",
+        "lib/netstandard1.3/NLog.xml",
+        "lib/netstandard1.5/NLog.dll",
+        "lib/netstandard1.5/NLog.xml",
+        "lib/netstandard2.0/NLog.dll",
+        "lib/netstandard2.0/NLog.xml",
+        "lib/sl4/NLog.dll",
+        "lib/sl4/NLog.xml",
+        "lib/sl5/NLog.dll",
+        "lib/sl5/NLog.xml",
+        "lib/wp8/NLog.dll",
+        "lib/wp8/NLog.xml",
+        "lib/xamarinios10/NLog.dll",
+        "lib/xamarinios10/NLog.xml",
+        "nlog.4.7.13.nupkg.sha512",
+        "nlog.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "clics.Batch.Core >= 3.1.0.23",
+      "clics.Tools.Core >= 1.3.0.31"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Max\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "2.0.0",
+    "restore": {
+      "projectUniqueName": "G:\\Maximilian\\C#\\CSharp-Übungen\\Dateiänderungskontrolle\\Dateiänderungskontrolle.csproj",
+      "projectName": "Dateiänderungskontrolle",
+      "projectPath": "G:\\Maximilian\\C#\\CSharp-Übungen\\Dateiänderungskontrolle\\Dateiänderungskontrolle.csproj",
+      "packagesPath": "C:\\Users\\Max\\.nuget\\packages\\",
+      "outputPath": "G:\\Maximilian\\C#\\CSharp-Übungen\\Dateiänderungskontrolle\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "\\\\clicsdc02\\Ordnerumleitungen\\max\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "http://clicscicd:8081/repository/nuget-group/": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "dependencies": {
+          "clics.Batch.Core": {
+            "target": "Package",
+            "version": "[3.1.0.23, )"
+          },
+          "clics.Tools.Core": {
+            "target": "Package",
+            "version": "[1.3.0.31, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.202/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1803",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Sie führen den Vorgang „restore“ mit der HTTP-Quelle „http://clicscicd:8081/repository/nuget-group/“ aus. Nicht-HTTPS-Zugriff wird in einer zukünftigen Version entfernt. Erwägen Sie die Migration zu einer HTTPS-Quelle."
+    }
+  ]
+}

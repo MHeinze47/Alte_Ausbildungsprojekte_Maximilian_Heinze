@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "HalloWelt": {
+      "commandName": "Project",
+      "commandLineArgs": "\"Kommerner Straße 436\" \"53881 Euskirchen\""
+    }
+  }
+}

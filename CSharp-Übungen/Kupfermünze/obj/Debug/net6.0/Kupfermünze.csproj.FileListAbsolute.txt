@@ -1,0 +1,168 @@
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.exe
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.deps.json
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.runtimeconfig.json
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.dll
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.pdb
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.csproj.AssemblyReference.cache
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.GeneratedMSBuildEditorConfig.editorconfig
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.AssemblyInfoInputs.cache
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.AssemblyInfo.cs
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.csproj.CoreCompileInputs.cache
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.dll
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\refint\Kupfermünze.dll
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.pdb
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.genruntimeconfig.cache
+G:\Mücahit\C#\CSharp Übungen\Kupfermünze\obj\Debug\net6.0\ref\Kupfermünze.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\NUnit3.TestAdapter.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\NUnit3.TestAdapter.pdb
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.engine.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.engine.api.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.engine.core.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\testcentric.engine.metadata.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.exe
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.deps.json
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.runtimeconfig.json
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.pdb
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\clics.Tools.Core.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.framework.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.framework.legacy.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.csproj.AssemblyReference.cache
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.GeneratedMSBuildEditorConfig.editorconfig
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.AssemblyInfoInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.AssemblyInfo.cs
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.csproj.CoreCompileInputs.cache
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermü.B2D24E85.Up2Date
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\refint\Kupfermünze.dll
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.pdb
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.genruntimeconfig.cache
+G:\Maximilian\C#\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\ref\Kupfermünze.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\NUnit3.TestAdapter.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.engine.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.engine.api.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.engine.core.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\testcentric.engine.metadata.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\NUnit3.TestAdapter.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.exe
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.deps.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.runtimeconfig.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Kupfermünze.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.ApplicationInsights.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.Testing.Extensions.Telemetry.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.Testing.Extensions.VSTestBridge.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.Testing.Platform.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.Testing.Extensions.MSBuild.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.TestPlatform.AdapterUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.framework.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\nunit.framework.legacy.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.Testing.Platform.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\bin\Debug\net6.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.csproj.AssemblyReference.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.gentestingplatformentrypointinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.genautoregisteredextensionsinputcache.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.AssemblyInfoInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.AssemblyInfo.cs
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.csproj.CoreCompileInputs.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.sourcelink.json
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupferm_.B2D24E85.Up2Date
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\refint\Kupfermünze.dll
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.pdb
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\Kupfermünze.genruntimeconfig.cache
+D:\Programmierung und Gestaltung\GitHub\Alte_Ausbildungsprojekte_Maximilian_Heinze\CSharp-Übungen\Kupfermünze\obj\Debug\net6.0\ref\Kupfermünze.dll
